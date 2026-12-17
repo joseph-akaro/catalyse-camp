@@ -33,6 +33,11 @@ catalyze-camp/
 │   ├── styles/
 │   └── scripts/
 │
+├── app.catalyzecamp.com/                 # Catalyze Kenya registration app (see its HOSTING.md)
+│   ├── index.html, ui.js, style.css
+│   ├── brand/
+│   └── api/                              # small function that talks to the database
+│
 └── README.md
 ```
 
@@ -74,6 +79,7 @@ Each site is deployed separately using Vercel:
 
 * `catalyzecamp.com` → catalyzecamp.com
 * `ke.catalyzecamp.com` → ke.catalyzecamp.com
+* `app.catalyzecamp.com` → app.catalyzecamp.com (Root Directory `app.catalyzecamp.com`)
 
 Deployment is connected to the `main` branch.
 
